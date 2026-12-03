@@ -276,7 +276,7 @@
 												"parameters": {
 													"container": "bronze",
 													"folder": {
-														"value": "@item().table",
+														"value": "@concat(item().table,'_cdc')\n",
 														"type": "Expression"
 													},
 													"file": "cdc.json"
