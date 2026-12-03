@@ -1,0 +1,33 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "df-azureproject008"
+		},
+		"AzureDataLakeStorage1_accountKey": {
+			"value": ""
+		},
+		"ls_AzureSql_password": {
+			"value": ""
+		},
+		"AzureDataLakeStorage1_properties_typeProperties_url": {
+			"value": "https://storageazureproject008.dfs.core.windows.net/"
+		},
+		"ls_AzureSql_properties_typeProperties_server": {
+			"value": "azureprojectserver008.database.windows.net"
+		},
+		"ls_AzureSql_properties_typeProperties_database": {
+			"value": "azureprojectdbsharath"
+		},
+		"ls_AzureSql_properties_typeProperties_userName": {
+			"value": "adminsharath"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
