@@ -315,6 +315,8 @@
 				"type": "String"
 			}
 		},
-		"annotations": []
-	}
+		"annotations": [],
+		"lastPublishTime": "2026-12-03T15:57:24Z"
+	},
+	"type": "Microsoft.DataFactory/factories/pipelines"
 }
